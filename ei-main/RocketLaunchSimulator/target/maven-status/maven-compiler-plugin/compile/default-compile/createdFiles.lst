@@ -1,0 +1,6 @@
+simulator\MissionControl.class
+simulator\commands\Command.class
+simulator\Rocket.class
+simulator\Stage.class
+simulator\Main.class
+simulator\commands\CommandFactory.class
